@@ -39,4 +39,4 @@ AI Visual Direction · Prompt Engineering · Storyboarding · CapCut · Canva
 
 ---
 
-Created by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
+Made by [Naim Rahman](https://www.nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
